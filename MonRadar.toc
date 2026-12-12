@@ -1,0 +1,8 @@
+## Interface: 11200
+## Title: MonRadar
+## Notes: Small range radar with configurable rings (needs SuperWoW for unit positions).
+## Author: Mon
+## Version: 0.2
+## SavedVariables: MonRadarDB
+
+MonRadar.lua
